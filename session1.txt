@@ -1,0 +1,58 @@
+
+TiffinGo - Smart Tiffin Booking App
+
+Developer: Build a customer login page for booking daily tiffin meals.
+Developer: Integrate an online payment option for monthly tiffin plans.
+
+Tester: Verify that customers receive the correct meal after booking.
+Tester: Simulate multiple bookings to check delivery slot availability.
+
+Designer: Sketch a simple homepage showing breakfast, lunch and dinner menus.
+Designer: Arrange the food images and booking buttons for easy navigation.
+
+Data Analyst: Analyze customer orders to identify the most popular tiffin meals.
+Data Analyst: Forecast the number of tiffin orders for the next week.
+
+AI Engineer: Train an AI model to suggest meals based on customer preferences.
+AI Engineer: Recommend suitable meal plans using previous customer orders.
+
+
+Emerging jobs
+
+1. AI/ML Engineer - Develops intelligent applications using artificial intelligence.
+2. Data Scientist - Studies data to find useful business insights.
+3. Cybersecurity Analyst - Protects systems and data from cyber threats.
+4. Cloud Engineer - Manages cloud-based applications and infrastructure.
+5. Robotics Engineer - Develops and maintains automated robotic systems.
+
+Sixth Team Member
+
+Cloud Engineer: Configure cloud hosting to store customer bookings and tiffin menu information.
+
+
+Product vs Service Company Comparison
+Product vs Service Company Comparison
+
+Factor: Who pays them
+Zoho (Product Company): Software customers
+TCS (Service Company): Business clients
+Your Tiffin App: Tiffin booking customers
+
+Factor: What they sell or deliver
+Zoho (Product Company): Software products
+TCS (Service Company): IT services
+Your Tiffin App: Tiffin meals and delivery
+
+Factor: A typical work item
+Zoho (Product Company): Create a CRM feature
+TCS (Service Company): Develop client software
+Your Tiffin App: Add a Sunday special menu
+[cite: 1, 2]
+
+
+
+Team tools
+
+GitHub: Push the Sunday special menu code to the project repository.
+Slack: Discuss the Sunday special menu with team members.
+Jira: Track the progress of the Sunday special menu feature.
